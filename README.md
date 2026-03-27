@@ -26,7 +26,7 @@ Add this repo as a marketplace in your Claude Code settings:
 {
   "extraKnownMarketplaces": [
     {
-      "name": "nmwcode-auto-mode",
+      "name": "nmwcode",
       "url": "https://raw.githubusercontent.com/nmwcode/auto-mode/main/.claude-plugin/marketplace.json"
     }
   ]
@@ -36,7 +36,7 @@ Add this repo as a marketplace in your Claude Code settings:
 Then install the plugin:
 
 ```
-/add-plugin auto-mode@nmwcode-auto-mode
+/add-plugin auto-mode@nmwcode
 ```
 
 ## How it works
