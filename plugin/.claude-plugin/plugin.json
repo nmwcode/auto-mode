@@ -1,0 +1,8 @@
+{
+  "name": "auto-mode",
+  "description": "AI safety classifier for Claude Code auto mode: auto-approves safe tools, blocks dangerous ones, uses Claude classifier as fallback",
+  "version": "1.0.0",
+  "author": {
+    "name": "nmwcode"
+  }
+}
